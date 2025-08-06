@@ -11,5 +11,5 @@ def test_hello_world(client):
     rv = client.get('/')
     assert rv.data == b'Hello, World!'
 
-def fail_test(client):
+def test_fail(client):
     assert True == False
